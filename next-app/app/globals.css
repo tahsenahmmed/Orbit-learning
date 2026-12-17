@@ -116,3 +116,27 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .sidebar,.topbar,.surface,.hero-card,.stat-card,.module-card{ -webkit-backdrop-filter:blur(14px) }
 @media(hover:none){.module-card:hover,.cloud-native-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.module-card:before,.module-card:after{transition:none}}
+
+
+/* Focused link-library experience */
+.simple-orbit .welcome h1{font-size:clamp(48px,6.8vw,82px);line-height:.99}
+.primary-cta{display:inline-flex;align-items:center;gap:25px;margin-top:22px;padding:13px 17px;border:1px solid #ffffff35;border-radius:9px;background:linear-gradient(135deg,#f1f1f1,#bdbdbd);color:#090909;font-size:11px;font-weight:650;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.primary-cta:hover{transform:translateY(-2px);box-shadow:0 10px 35px #ffffff18}
+.section-heading .text-action{border:0;background:transparent;color:#aaa;font-size:10px;cursor:pointer}
+.top-links{display:grid;gap:8px}
+.top-link{display:flex;align-items:center;gap:15px;padding:14px 17px;text-decoration:none;color:#eee;transition:transform .2s,border-color .2s}
+.top-link:hover{transform:translateX(3px);border-color:#ffffff45}
+.rank{color:#666;font:500 12px 'Space Grotesk';font-variant-numeric:tabular-nums}
+.top-link-info{display:grid;gap:5px;flex:1;min-width:0}
+.top-link-info b{font:500 12px 'Space Grotesk';overflow-wrap:anywhere}
+.top-link-info small,.open-count small{color:#777;font-size:8px;letter-spacing:.1em}
+.open-count{display:grid;gap:3px;text-align:right;font:500 13px 'Space Grotesk';font-variant-numeric:tabular-nums}
+.link-arrow{color:#777;font-size:15px}
+.empty-dashboard{margin-top:2px;padding:28px}
+.empty-dashboard>span{color:#aaa;font-size:23px}
+.empty-dashboard h3{margin:12px 0 6px;font:500 17px 'Space Grotesk'}
+.empty-dashboard p,.dashboard-tip p{max-width:440px;color:#85858d;font-size:10px;line-height:1.8}
+.empty-dashboard button{margin-top:9px;padding:10px 13px;border:1px solid #ffffff25;border-radius:8px;background:#151515;color:#eee;font-size:10px;cursor:pointer}
+.dashboard-tip h3{margin:10px 0;font:500 17px 'Space Grotesk'}
+.simple-orbit .library-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:720px){.simple-orbit .welcome h1{font-size:clamp(43px,12vw,62px)}.top-link{gap:10px;padding:12px}.open-count{font-size:11px}.simple-orbit .library-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
