@@ -140,3 +140,35 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .dashboard-tip h3{margin:10px 0;font:500 17px 'Space Grotesk'}
 .simple-orbit .library-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:720px){.simple-orbit .welcome h1{font-size:clamp(43px,12vw,62px)}.top-link{gap:10px;padding:12px}.open-count{font-size:11px}.simple-orbit .library-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Minimal interface pass */
+.orbit-app{background:#050505!important}
+.orbit-app:before,.welcome:after,.brand-mark,.universe-card,.local-status,.avatar,.side-caption{display:none!important}
+.sidebar{background:#050505!important;box-shadow:none!important;border-right:1px solid #202020!important}
+.brand{letter-spacing:.08em!important;font-size:15px!important}
+.side-nav button{border:0!important;border-radius:6px!important;background:transparent!important;transform:none!important}
+.side-nav button:before{display:none!important}
+.side-nav button.active{background:#171717!important;color:#fff!important}
+.topbar{background:#050505!important;box-shadow:none!important;backdrop-filter:none!important}
+.page-content{padding-top:42px!important}
+.welcome{min-height:0!important;margin-bottom:30px!important}
+.welcome h1,.simple-orbit .welcome h1{font-size:clamp(32px,4vw,48px)!important;line-height:1.1!important;letter-spacing:-.05em!important;margin:0 0 8px!important;color:#f4f4f4!important}
+.welcome h1 em{background:none!important;color:inherit!important}
+.welcome p{font-size:13px!important;color:#929292!important}
+.primary-cta{margin-top:14px!important;padding:10px 14px!important;background:#f0f0f0!important;color:#111!important;border:0!important;box-shadow:none!important;border-radius:6px!important}
+.primary-cta:hover{transform:none!important;box-shadow:none!important}
+.stats-grid{gap:10px!important}
+.stat-card,.surface,.top-link,.empty-dashboard,.dashboard-tip,.hero-card,.module-card{background:#101010!important;border:1px solid #202020!important;box-shadow:none!important;backdrop-filter:none!important;border-radius:8px!important}
+.stat-card:after,.module-card:before,.module-card:after{display:none!important}
+.stat-card:hover,.module-card:hover,.cloud-native-card:hover,.top-link:hover{transform:none!important;box-shadow:none!important}
+.stat-card{min-height:95px!important;padding:15px!important}
+.stat-card b{font-size:27px!important}
+.section-heading{margin-top:34px!important}
+.section-heading h2{font-size:19px!important;letter-spacing:-.025em!important}
+.top-links{gap:6px!important}
+.top-link{padding:12px 14px!important}
+.top-link:hover{background:#151515!important;border-color:#333!important}
+.rank{color:#888!important}
+.app-footer,.quote-card,.constellation-card{display:none!important}
+@media(max-width:720px){.page-content{padding-top:28px!important}.welcome{min-height:0!important}.stat-card{min-height:84px!important}}
