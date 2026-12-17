@@ -1,38 +1,14 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080808"><meta name="description" content="ORBIT — your personal resource library">
-<title>ORBIT</title><link rel="stylesheet" href="./style.css">
-</head>
-<body>
-<aside class="sidebar" id="sidebar">
-  <div class="side-top"><a class="brand" href="./">ORBIT</a><button class="icon-btn collapse-btn" id="sidebarToggle" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar">‹</button></div>
-  <nav class="side-nav" aria-label="Main navigation">
-    <button class="nav active" data-view="all"><span class="nav-icon">▦</span><span class="side-label">All resources</span></button>
-    <button class="nav" data-view="favorites"><span class="nav-icon">☆</span><span class="side-label">Favorites</span></button>
-    <button class="nav" data-view="recent"><span class="nav-icon">◷</span><span class="side-label">Recently opened</span></button>
-  </nav>
-
-</aside>
-<div class="app-shell">
-<header class="mobile-header"><a class="brand" href="./">ORBIT</a><button class="btn primary" data-add>＋ Add link</button></header><nav class="mobile-nav" aria-label="Library views"><button class="nav active" data-view="all">All</button><button class="nav" data-view="favorites">Favorites</button><button class="nav" data-view="recent">Recent</button></nav>
-<main>
-  <div class="page-head"><div><h1 id="pageTitle">All resources</h1><p id="pageSub">Your saved links, in one place.</p></div><button class="btn primary desktop-add" data-add>＋ Add link</button></div>
-  <div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search your resources" aria-label="Search your resources"></label><select id="sort" aria-label="Sort resources"><option value="recent">Recently added</option><option value="popular">Most opened</option><option value="az">Name A–Z</option><option value="favorites">Favorites first</option></select></div>
-  <div class="filters" id="filters">
-    <button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Study">Study</button><button class="filter" data-filter="Books">Books</button><button class="filter" data-filter="Research">Research</button><button class="filter" data-filter="Other">Other</button>
-  </div>
-  <div class="list-meta"><span id="count">0 resources</span><span id="summary"></span><button class="text-btn" id="backup">↓ Export</button></div>
-  <div id="items" class="list" aria-live="polite"></div>
-</main>
-</div>
-<dialog id="editor"><form id="form"><div class="dialog-head"><div><span class="eyebrow">YOUR LIBRARY</span><h2 id="formHeading">Add a link</h2></div><button type="button" class="icon-btn" id="closeEditor" aria-label="Close">×</button></div>
-<label>Title<input id="title" maxlength="120" placeholder="e.g. Cell Biology — Lecture 01" required></label>
-<label>Google Drive or public link<input id="url" type="url" placeholder="https://…" required></label>
-<label>Category<select id="category"><option>Study</option><option>Books</option><option>Research</option><option>Other</option></select></label>
-<label>Tags <span>(optional)</span><input id="tags" maxlength="180" placeholder="biology, genetics, lecture"></label>
-<div class="actions"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn primary">Save link</button></div></form></dialog>
-<dialog id="viewer" class="viewer"><div class="viewer-head"><div><span class="eyebrow">RESOURCE PREVIEW</span><h2 id="viewerTitle">Preview</h2></div><div class="actions"><a class="btn primary" id="original" target="_blank" rel="noopener">Open original ↗</a><button class="btn" id="closeViewer">Close</button></div></div><div id="preview" class="preview"></div></dialog>
-<div id="toast" role="status" aria-live="polite"></div><script src="./app.js" defer></script>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808"><meta name="description" content="ORBIT — your Google Drive links"><title>ORBIT</title><link rel="stylesheet" href="./style.css"></head>
+<body><main class="library">
+<header class="topbar"><a class="brand" href="./">ORBIT</a><button class="btn primary" id="addLink">＋ Add link</button></header>
+<section class="content"><div class="intro"><h1>Your library</h1><p>Keep your Google Drive resources in one place.</p></div>
+<div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search links…" aria-label="Search links"></label><select id="sort" aria-label="Sort links"><option value="popular">Most opened</option><option value="recent">Recently added</option><option value="az">Name A–Z</option></select></div>
+<div class="list-meta"><span id="count">0 links</span><span id="totalOpens"></span></div><div id="items" class="list" aria-live="polite"></div>
+</section></main>
+<dialog id="editor"><form id="form"><div class="dialog-head"><div><span class="eyebrow">NEW RESOURCE</span><h2>Add a link</h2></div><button type="button" class="icon-btn" id="closeEditor" aria-label="Close">×</button></div>
+<label>Link name<input id="title" maxlength="120" placeholder="e.g. Anatomy — Lecture 01" required></label>
+<label>Google Drive link<input id="url" type="url" placeholder="Paste a Google Drive link" required></label>
+<p class="hint">Paste a shareable Google Drive, Docs, Sheets, or Slides link.</p>
+<div class="actions"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn primary" type="submit">Save link</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div><script src="./app.js" defer></script></body></html>
