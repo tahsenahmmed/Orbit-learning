@@ -39,10 +39,10 @@ React modules must read and write the same schemas initially. Add versioned migr
 1. Establish the Next.js build and static-export pipeline (this stage).
 2. Move the shared shell, navigation, dashboard and global search into React (implemented).
 3. Port Academics, Knowledge Base and Planner while preserving the existing storage schema (implemented: course creation, note capture/deletion, task creation/completion/deletion).
-4. Port Cloud Library, including previews, folders, bulk import, PDF extraction and full-text search.
+4. Port Cloud Library, including Google Drive/Dropbox/OneDrive/GitHub link parsing, previews, folders, favorites, sorting, bulk import, local PDF text extraction and full-text search (native module implemented; regression testing remains).
 5. Port Biology Lab, Space Observatory, settings and backup import/export.
 6. Run regression checks and verify mobile/desktop behavior.
-7. Switch the GitHub Pages deployment artifact from the repository root to `next-app/out` only after parity is confirmed.
+7. Verify the GitHub Actions static build and deployment, then complete data-compatibility and device regression checks before retiring the legacy application.
 
 ## Temporary bridge
 
@@ -64,4 +64,4 @@ npm run typecheck
 npm run build
 ```
 
-Do not change the production Pages workflow until the migration reaches step 7.
+The Pages workflow now builds the Next.js static export from `next-app/` and deploys `next-app/out`. Keep the legacy copy until deployment and data-compatibility checks pass.
