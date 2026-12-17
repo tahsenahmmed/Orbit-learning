@@ -10,7 +10,7 @@ type WorkspaceData = {
 };
 
 const STORAGE_KEY = "orbit.workspace.v1";
-const LEGACY = "https://tahsenahmmed.github.io/Orbit-learning/";
+const LEGACY = "https://tahsenahmmed.github.io/Orbit-learning/legacy/index.html";
 const nav = [
   ["overview", "Overview", "◈"], ["academics", "Academics", "▤"],
   ["knowledge", "Knowledge base", "⌘"], ["biology", "Biology lab", "⌬"],
