@@ -32,7 +32,7 @@ export default function HomePage() {
       if (raw) setData(JSON.parse(raw) as WorkspaceData);
     } catch { /* Keep the workspace usable if old data is malformed. */ }
     setReady(true);
-  }, []);
+  }, [active]);
 
   const notes = data.notes ?? [];
   const tasks = data.tasks ?? [];
