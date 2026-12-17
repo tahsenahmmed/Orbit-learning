@@ -1,0 +1,40 @@
+name: ORBIT Next.js validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "next-app/**"
+      - ".github/workflows/nextjs-check.yml"
+  pull_request:
+    paths:
+      - "next-app/**"
+      - ".github/workflows/nextjs-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: next-app
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: next-app/package-lock.json
+      - name: Install dependencies
+        run: npm install
+      - name: Type check
+        run: npm run typecheck
+      - name: Build static export
+        run: npm run build
+      - name: Verify export
+        run: test -f out/index.html
