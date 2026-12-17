@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import WorkspaceModules from "./workspace-modules";
+import CloudLibrary from "./cloud-library";
 
 type WorkspaceData = {
   notes?: Array<{ id?: string | number; text?: string }>;
@@ -129,6 +130,8 @@ export default function HomePage() {
             </>
           ) : ["academics", "knowledge", "planner"].includes(active) ? (
             <WorkspaceModules active={active} />
+          ) : active === "library" ? (
+            <CloudLibrary />
           ) : (
             <section className="module-landing">
               <div className="eyebrow">ORBIT WORKSPACE / MODULE</div>
