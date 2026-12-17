@@ -37,8 +37,8 @@ React modules must read and write the same schemas initially. Add versioned migr
 ## Migration order
 
 1. Establish the Next.js build and static-export pipeline (this stage).
-2. Move the shared shell, navigation, dashboard and global search into React.
-3. Port Academics, Knowledge Base and Planner while preserving the existing storage schema.
+2. Move the shared shell, navigation, dashboard and global search into React (implemented).
+3. Port Academics, Knowledge Base and Planner while preserving the existing storage schema (implemented: course creation, note capture/deletion, task creation/completion/deletion).
 4. Port Cloud Library, including previews, folders, bulk import, PDF extraction and full-text search.
 5. Port Biology Lab, Space Observatory, settings and backup import/export.
 6. Run regression checks and verify mobile/desktop behavior.
