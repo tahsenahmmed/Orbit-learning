@@ -128,3 +128,14 @@ footer span{color:#4e4e55}
 .cloud-media-preview{max-width:100%;max-height:100%;object-fit:contain}
 #cloudPreviewBody video{max-width:100%;max-height:100%}
 @media(max-width:740px){.library-toolbar{flex-wrap:wrap}.library-search-wrap{flex-basis:100%}.cloud-library-controls{width:100%}.cloud-library-controls select{flex:1}.cloud-library-controls button{white-space:nowrap}}
+
+/* ORBIT Library collections dashboard */
+.cloud-library-dashboard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0 18px}
+.library-stat{padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#101011,#050505)}
+.library-stat small,.library-stat b{display:block}.library-stat small{font-size:8px;color:#85858d;letter-spacing:.12em}.library-stat b{font:600 24px 'Space Grotesk';margin-top:7px}
+.cloud-folder-bar{display:flex;gap:7px;flex-wrap:wrap;margin:-5px 0 18px}
+.cloud-folder-bar button{border:1px solid var(--line);background:#080808;color:#888;border-radius:8px;padding:7px 10px;font-size:9px}
+.cloud-folder-bar button.active,.cloud-folder-bar button:hover{color:#fff;border-color:#ffffff55;background:#ffffff0d}
+.cloud-library-controls #cloudBulkImport{color:#eee;border-color:#ffffff35}
+.bulk-help{font-size:10px;color:#888;line-height:1.6}.cloud-dialog textarea{width:100%;resize:vertical;background:#050505;border:1px solid var(--line-strong);border-radius:9px;padding:12px;color:#eee;font:11px/1.6 'DM Sans'}
+@media(max-width:740px){.cloud-library-dashboard{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.library-stat{padding:11px}.library-stat b{font-size:21px}}
