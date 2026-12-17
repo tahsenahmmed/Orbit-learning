@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import WorkspaceModules from "./workspace-modules";
 
 type WorkspaceData = {
   notes?: Array<{ id?: string | number; text?: string }>;
@@ -126,6 +127,8 @@ export default function HomePage() {
                 <article className="surface activity-card"><small>YOUR RECENT ACTIVITY</small><h3>Keep the momentum</h3>{data.activity?.length ? data.activity.slice(0, 4).map((item, i) => <p key={i}>{item.s}<small>{item.at}</small></p>) : <p className="muted">Your learning journey starts here.</p>}</article>
               </section>
             </>
+          ) : ["academics", "knowledge", "planner"].includes(active) ? (
+            <WorkspaceModules active={active} />
           ) : (
             <section className="module-landing">
               <div className="eyebrow">ORBIT WORKSPACE / MODULE</div>
