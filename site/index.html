@@ -1,14 +1,7 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808"><meta name="description" content="ORBIT — your Google Drive links"><title>ORBIT</title><link rel="stylesheet" href="./style.css"></head>
-<body><main class="library">
-<header class="topbar"><a class="brand" href="./">ORBIT</a><button class="btn primary" id="addLink">＋ Add link</button></header>
-<section class="content"><div class="intro"><h1>Your library</h1><p>Keep your Google Drive resources in one place.</p></div>
-<div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search links…" aria-label="Search links"></label><select id="sort" aria-label="Sort links"><option value="popular">Most opened</option><option value="recent">Recently added</option><option value="az">Name A–Z</option></select></div>
-<div class="list-meta"><span id="count">0 links</span><span id="totalOpens"></span></div><div id="items" class="list" aria-live="polite"></div>
-</section></main>
-<dialog id="editor"><form id="form"><div class="dialog-head"><div><span class="eyebrow">NEW RESOURCE</span><h2>Add a link</h2></div><button type="button" class="icon-btn" id="closeEditor" aria-label="Close">×</button></div>
-<label>Link name<input id="title" maxlength="120" placeholder="e.g. Anatomy — Lecture 01" required></label>
-<label>Google Drive link<input id="url" type="url" placeholder="Paste a Google Drive link" required></label>
-<p class="hint">Paste a shareable Google Drive, Docs, Sheets, or Slides link.</p>
-<div class="actions"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn primary" type="submit">Save link</button></div></form></dialog>
-<dialog id="reader" class="reader"><div class="reader-head"><div class="reader-label"><strong id="readerTitle">Document reader</strong><span>Google Drive preview</span></div><div class="reader-actions"><a id="readerOriginal" class="btn" href="#" target="_blank" rel="noopener noreferrer">Open in Drive ↗</a><button type="button" class="icon-btn" id="closeReader" aria-label="Close reader">×</button></div></div><div class="reader-frame"><iframe id="readerFrame" title="Google Drive document reader" allow="autoplay" referrerpolicy="no-referrer"></iframe></div></dialog><div id="toast" role="status" aria-live="polite"></div><script src="./app.js" defer></script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808"><meta name="description" content="ORBIT — your document library"><title>ORBIT</title><link rel="stylesheet" href="./style.css"></head>
+<body><main class="library"><header class="topbar"><a class="brand" href="./">ORBIT</a><button class="btn primary" id="addLink">＋ Add link</button></header>
+<section class="content"><div id="items" class="list" aria-live="polite"></div></section></main>
+<dialog id="editor"><form id="form"><div class="dialog-head"><h2>Add a link</h2><button type="button" class="icon-btn" id="closeEditor" aria-label="Close">×</button></div><label>Link name<input id="title" maxlength="120" placeholder="Document name" required></label><label>Google Drive link<input id="url" type="url" placeholder="Paste your Drive link" required></label><p class="hint">Use a shareable Google Drive or Google Docs link.</p><div class="actions"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn primary" type="submit">Add</button></div></form></dialog>
+<dialog id="reader" class="reader"><div class="reader-head"><strong id="readerTitle">Document</strong><div class="reader-actions"><a id="readerOriginal" class="btn" href="#" target="_blank" rel="noopener noreferrer">Open in Drive ↗</a><button type="button" class="icon-btn" id="closeReader" aria-label="Close reader">×</button></div></div><iframe id="readerFrame" title="Document reader" allow="autoplay" referrerpolicy="no-referrer"></iframe></dialog>
+<div id="toast" role="status" aria-live="polite"></div><script src="./app.js" defer></script></body></html>
