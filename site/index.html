@@ -11,4 +11,4 @@
 <label>Google Drive link<input id="url" type="url" placeholder="Paste a Google Drive link" required></label>
 <p class="hint">Paste a shareable Google Drive, Docs, Sheets, or Slides link.</p>
 <div class="actions"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn primary" type="submit">Save link</button></div></form></dialog>
-<div id="toast" role="status" aria-live="polite"></div><script src="./app.js" defer></script></body></html>
+<dialog id="reader" class="reader"><div class="reader-head"><div class="reader-label"><strong id="readerTitle">Document reader</strong><span>Google Drive preview</span></div><div class="reader-actions"><a id="readerOriginal" class="btn" href="#" target="_blank" rel="noopener noreferrer">Open in Drive ↗</a><button type="button" class="icon-btn" id="closeReader" aria-label="Close reader">×</button></div></div><div class="reader-frame"><iframe id="readerFrame" title="Google Drive document reader" allow="autoplay" referrerpolicy="no-referrer"></iframe></div></dialog><div id="toast" role="status" aria-live="polite"></div><script src="./app.js" defer></script></body></html>
