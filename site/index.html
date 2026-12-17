@@ -13,17 +13,17 @@
     <button class="nav" data-view="favorites"><span class="nav-icon">☆</span><span class="side-label">Favorites</span></button>
     <button class="nav" data-view="recent"><span class="nav-icon">◷</span><span class="side-label">Recently opened</span></button>
   </nav>
-  <div class="side-bottom"><button class="text-btn" id="backup">↓ <span class="side-label">Export backup</span></button></div>
+
 </aside>
 <div class="app-shell">
-<header class="mobile-header"><a class="brand" href="./">ORBIT</a><button class="btn primary" data-add>＋ Add link</button></header>
+<header class="mobile-header"><a class="brand" href="./">ORBIT</a><button class="btn primary" data-add>＋ Add link</button></header><nav class="mobile-nav" aria-label="Library views"><button class="nav active" data-view="all">All</button><button class="nav" data-view="favorites">Favorites</button><button class="nav" data-view="recent">Recent</button></nav>
 <main>
   <div class="page-head"><div><h1 id="pageTitle">All resources</h1><p id="pageSub">Your saved links, in one place.</p></div><button class="btn primary desktop-add" data-add>＋ Add link</button></div>
   <div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search your resources" aria-label="Search your resources"></label><select id="sort" aria-label="Sort resources"><option value="recent">Recently added</option><option value="popular">Most opened</option><option value="az">Name A–Z</option><option value="favorites">Favorites first</option></select></div>
   <div class="filters" id="filters">
     <button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Study">Study</button><button class="filter" data-filter="Books">Books</button><button class="filter" data-filter="Research">Research</button><button class="filter" data-filter="Other">Other</button>
   </div>
-  <div class="list-meta"><span id="count">0 resources</span><span id="summary"></span></div>
+  <div class="list-meta"><span id="count">0 resources</span><span id="summary"></span><button class="text-btn" id="backup">↓ Export</button></div>
   <div id="items" class="list" aria-live="polite"></div>
 </main>
 </div>
