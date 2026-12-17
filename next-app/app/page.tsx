@@ -10,7 +10,7 @@ export default function HomePage() {
     <main className="migration-shell">
       <iframe
         className="legacy-workspace"
-        src="/Orbit-learning/index.html"
+        src="https://tahsenahmmed.github.io/Orbit-learning/"
         title="ORBIT current workspace"
         allow="fullscreen"
       />
